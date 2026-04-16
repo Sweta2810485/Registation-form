@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Registation Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <h1>Registation Form</h1>
+        <div class="form-container">
+            <form>
+                <div class="input-name">
+                    <i class="fa-solid fa-circle-user" ></i>
+                    <input type="text" placeholder="First Name" class="name">
+                    <span>
+                    <i class="fa-solid fa-circle-user"></i>
+                    <input type="text" placeholder="Last Name" class="name">
+                    </span>
+                </div>
+
+                <div class="input-name">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="text" placeholder="Email" class="text-name">
+                </div>
+                
+                <div class="input-name">
+                    <i class="fa-etch fa-solid fa-lock"></i>
+                    <input type="text" placeholder="password" class="text-name">
+                </div>
+
+                <div class="input-name">
+                    <i class="fa-etch fa-solid fa-lock"></i>
+                    <input type="text" placeholder="Confirm password" class="text-name">
+                </div>
+
+                <div class="input-name">
+                    <input type="radio" class="radio-button" name="gender" value="Male">
+                    <label style="margin-right: 30px;">Male</label> 
+
+                    <input type="radio" class="radio-button" name="gender" value="Female">
+                    <label>Female</label> 
+                </div>
+
+                <div class="input-name">
+                   <select class="country">
+                        <option>Select a Country</option>
+                        <option>India</option>
+                        <option>Utarpradesh</option>
+                        <option>Rajastan</option>
+                        <option>China</option>
+                        <option>Bihar</option>
+                    </select>
+                    <div class="arrow"></div>
+                </div>
+
+                <div class="input-name">
+                    <input type="checkbox" class="check-button">
+                    <label>I accept the terms and Conditions</label>
+                </div>
+
+                <div class="input-name">
+                    <input type="submit" class="button" value="Register">
+                </div>
+
+            </form>
+        </div>
+    </div>
+</body>
+</html>
